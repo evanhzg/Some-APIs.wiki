@@ -432,4 +432,4 @@ I finished the API by adding the **Swagger Data** for each protocol, just before
 npm run dev
 ```
 
-Go to **[http://localhost:3000/](http://localhost:3000)/api-docs** and you’ll have access to the whole Swagger documentation !
+Go to **http://localhost:3000/api-docs** and you’ll have access to the whole Swagger documentation !
