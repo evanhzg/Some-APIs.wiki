@@ -6,7 +6,7 @@ Opened a terminal (**Debian/WSL2**) & installed and started **PostgreSQL**
 sudo apt update
 sudo apt install postgresql postgresql-contrib
 
-****sudo service postgresql start
+sudo service postgresql start
 ```
 
 For temporary issues fixes, set my User folder **permissions** open
