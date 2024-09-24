@@ -367,7 +367,7 @@ I finished the API by adding the **Swagger Data** for each protocol, just before
 ```jsx
 // EDIT BY ID
 
-/[**](http://localhost:3000/)
+/**
  * @swagger
  * /payments/{id}:
  *   put:
