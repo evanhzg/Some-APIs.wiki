@@ -191,4 +191,4 @@ Run the app (--reload for hot module refresh, whenever changes happen it will ap
 uvicorn main:app --reload
 ```
 
-Now, head to [[**](http://localhost:8000/docs)http://localhost:8000/docs**](http://localhost:8000/docs) to get the Swagger documentation !
+Now, head to **http://localhost:8000/docs** to get the Swagger documentation !
